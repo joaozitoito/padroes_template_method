@@ -45,7 +45,7 @@ Métodos concretos → partes comuns do algoritmo.
 
 Subclasses → personalizam apenas o que muda.
 
-❌ Problema (Sem o Padrão Template Method)
+# ❌ Problema (Sem o Padrão Template Method)
 
 Cada tipo de pedido possui sua própria lógica duplicada, deixando o sistema:
 
